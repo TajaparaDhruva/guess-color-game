@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <link rel="stylesheet" href="Guess_color.css">
+    <title>Color Guessing Game</title>
+</head>
+<body>
+    <div class="container">
+        <!--Header Section-->
+        <header>
+            <h1>THE GREAT</h1>
+            <h1 id="colorDisplay" class="color-display">RGB Color Guessing Game</h1>
+            <h1>GUESSING GAME</h1>
+        </header>
+
+        <!--Message Display-->
+        <div class="message" id="message">Pick a color!</div>
+
+        <!--Streak Display-->
+        <div class="streak-section">
+            <div class="streak-box">
+                <h3>Current Streak</h3>
+                <div id="currentStreak" class="streak-number">0</div>
+            </div>
+            <div class="streak-box">
+                <h3>Best Streak</h3>
+                <div id="bestStreak" class="streak-number">0</div>
+            </div>
+        </div>
+
+        <!--Control Buttons-->
+        <div class="controls">
+            <button id="newRoundBtn" class="control-btn">NEW ROUND</button>
+            <button id="easyBtn" class="mode-btn">EASY</button>
+            <button id="hardBtn" class="mode-btn selected">HARD</button>
+            <button id="resetStreakBtn" class="control-btn">RESET STREAK</button>
+        </div>
+
+        <!--Color Box Grid-->
+        <div id="colorBoxContainer" class="color-box-container">
+            <div class="color-box">1</div>
+            <div class="color-box">2</div>
+            <div class="color-box">3</div>
+            <div class="color-box">4</div>
+            <div class="color-box">5</div>
+            <div class="color-box">6</div>
+        </div>
+    </div>
+    <script src="Guess_color.js"></script>
+</body>
+</html>
